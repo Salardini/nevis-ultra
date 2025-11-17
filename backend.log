@@ -1,0 +1,10 @@
+INFO:     Started server process [743813]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8015 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48026 - "OPTIONS /api/upload/file HTTP/1.1" 200 OK
+INFO:nevis-backend:Skipping upload for documents/local-user/3d37bbf7-2343-405c-80d6-ecf7c007a32f-AF0279266FB9341F0D4C27246F0_648F5C9B_19A35B8__1_.pdf (storage disabled)
+INFO:nevis-backend:Audit log (local): user=local-user action=upload_file details={'filename': 'documents/local-user/3d37bbf7-2343-405c-80d6-ecf7c007a32f-AF0279266FB9341F0D4C27246F0_648F5C9B_19A35B8__1_.pdf'}
+INFO:     127.0.0.1:48026 - "POST /api/upload/file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48026 - "OPTIONS /api/extract-text HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48026 - "POST /api/extract-text HTTP/1.1" 200 OK
